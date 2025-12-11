@@ -1,0 +1,1115 @@
+{
+  "feature_stats": {
+    "Close to Shops": {
+      "count": 6384,
+      "avg_price_with": 979704.2888471178,
+      "uplift": -67272.47774232458,
+      "z_score": -0.43650225226338674
+    },
+    "Electricity Utilities": {
+      "count": 5942,
+      "avg_price_with": 836592.21709862,
+      "uplift": -210384.54949082236,
+      "z_score": -0.7157054754580328
+    },
+    "Close to Town": {
+      "count": 4632,
+      "avg_price_with": 1168020.1213298792,
+      "uplift": 121043.35474043677,
+      "z_score": -0.06910915421523495
+    },
+    "Urbanisation": {
+      "count": 5163,
+      "avg_price_with": 853009.2095680806,
+      "uplift": -193967.55702136178,
+      "z_score": -0.683676890051968
+    },
+    "Street Views": {
+      "count": 1589,
+      "avg_price_with": 621312.4606670862,
+      "uplift": -425664.3059223562,
+      "z_score": -1.1357036010520287
+    },
+    "South Orientation": {
+      "count": 5513,
+      "avg_price_with": 1209384.2913114456,
+      "uplift": 162407.52472200326,
+      "z_score": 0.011589905217854508
+    },
+    "Close To Sea": {
+      "count": 5110,
+      "avg_price_with": 1018690.5152641878,
+      "uplift": -28286.25132525456,
+      "z_score": -0.3604424206723004
+    },
+    "Fireplace Climate Control": {
+      "count": 2763,
+      "avg_price_with": 1552338.941368078,
+      "uplift": 505362.17477863573,
+      "z_score": 0.6806742286820543
+    },
+    "Ensuite Bathroom": {
+      "count": 5118,
+      "avg_price_with": 1213818.7155138727,
+      "uplift": 166841.9489244303,
+      "z_score": 0.0202412056651417
+    },
+    "Fully Furnished Furniture": {
+      "count": 3753,
+      "avg_price_with": 1094769.273381295,
+      "uplift": 47792.50679185253,
+      "z_score": -0.21201724435124628
+    },
+    "Fully Fitted Kitchen": {
+      "count": 8619,
+      "avg_price_with": 1065441.995591136,
+      "uplift": 18465.229001693544,
+      "z_score": -0.2692330360485885
+    },
+    "Fitted Wardrobes": {
+      "count": 7530,
+      "avg_price_with": 1055681.8579017264,
+      "uplift": 8705.091312284,
+      "z_score": -0.2882744898435951
+    },
+    "Private Terrace": {
+      "count": 8183,
+      "avg_price_with": 1056311.9013809117,
+      "uplift": 9335.134791469318,
+      "z_score": -0.28704531212300105
+    },
+    "Storage Room": {
+      "count": 4655,
+      "avg_price_with": 1232890.3207303975,
+      "uplift": 185913.5541409551,
+      "z_score": 0.05744878419357874
+    },
+    "Sea Views": {
+      "count": 5344,
+      "avg_price_with": 1319977.7208083833,
+      "uplift": 273000.9542189409,
+      "z_score": 0.2273511726108615
+    },
+    "Communal Garden": {
+      "count": 4919,
+      "avg_price_with": 596922.6088635902,
+      "uplift": -450054.1577258522,
+      "z_score": -1.1832867654460368
+    },
+    "Close to Golf": {
+      "count": 4325,
+      "avg_price_with": 1205585.414566474,
+      "uplift": 158608.64797703165,
+      "z_score": 0.004178520428601799
+    },
+    "Close to Schools": {
+      "count": 5840,
+      "avg_price_with": 1083171.9993150686,
+      "uplift": 36195.23272562621,
+      "z_score": -0.23464284301669258
+    },
+    "Excellent Condition": {
+      "count": 5825,
+      "avg_price_with": 1189312.1682403435,
+      "uplift": 142335.40165090107,
+      "z_score": -0.027569624717957316
+    },
+    "Satellite TV": {
+      "count": 1790,
+      "avg_price_with": 1409891.6625698323,
+      "uplift": 362914.8959803899,
+      "z_score": 0.4027679773794344
+    },
+    "Near Transport": {
+      "count": 4782,
+      "avg_price_with": 920785.5382685069,
+      "uplift": -126191.22832093551,
+      "z_score": -0.5514492645396049
+    },
+    "Marble Flooring": {
+      "count": 3860,
+      "avg_price_with": 1082604.747927461,
+      "uplift": 35627.98133801867,
+      "z_score": -0.2357495170648469
+    },
+    "Close To Marina": {
+      "count": 1397,
+      "avg_price_with": 931606.6306370795,
+      "uplift": -115370.1359523629,
+      "z_score": -0.5303379506519686
+    },
+    "Pool Views": {
+      "count": 3390,
+      "avg_price_with": 1462463.1589970503,
+      "uplift": 415486.39240760787,
+      "z_score": 0.505331870636742
+    },
+    "Resale": {
+      "count": 4523,
+      "avg_price_with": 806481.610877736,
+      "uplift": -240495.15571170638,
+      "z_score": -0.7744494947884902
+    },
+    "Town": {
+      "count": 2026,
+      "avg_price_with": 689623.16041461,
+      "uplift": -357353.6061748323,
+      "z_score": -1.0024334490993125
+    },
+    "Garden Views": {
+      "count": 4802,
+      "avg_price_with": 1244449.1103706788,
+      "uplift": 197472.34378123644,
+      "z_score": 0.07999930201060078
+    },
+    "Entry Phone Security": {
+      "count": 3218,
+      "avg_price_with": 1071449.2066500932,
+      "uplift": 24472.440060650813,
+      "z_score": -0.25751332107570396
+    },
+    "Lift": {
+      "count": 4232,
+      "avg_price_with": 877473.6457939509,
+      "uplift": -169503.1207954915,
+      "z_score": -0.6359482158426623
+    },
+    "Close to port": {
+      "count": 2231,
+      "avg_price_with": 1156745.1174361273,
+      "uplift": 109768.35084668489,
+      "z_score": -0.09110602275473852
+    },
+    "Covered Terrace": {
+      "count": 6221,
+      "avg_price_with": 1189864.0268445588,
+      "uplift": 142887.2602551164,
+      "z_score": -0.02649298108362161
+    },
+    "Gated Complex Security": {
+      "count": 4919,
+      "avg_price_with": 823123.1542996544,
+      "uplift": -223853.61228978797,
+      "z_score": -0.7419828236994244
+    },
+    "Communal Pool": {
+      "count": 5553,
+      "avg_price_with": 599467.5429497568,
+      "uplift": -447509.22363968554,
+      "z_score": -1.1783217489313969
+    },
+    "Close To Forest": {
+      "count": 1369,
+      "avg_price_with": 1055108.8860482103,
+      "uplift": 8132.119458767935,
+      "z_score": -0.28939232418382205
+    },
+    "Access for people with reduced mobility": {
+      "count": 1235,
+      "avg_price_with": 917397.6048582996,
+      "uplift": -129579.16173114278,
+      "z_score": -0.5580589230858178
+    },
+    "Communal Parking": {
+      "count": 1335,
+      "avg_price_with": 566643.4546816479,
+      "uplift": -480333.31190779444,
+      "z_score": -1.24235961192165
+    },
+    "More Than One Parking": {
+      "count": 2062,
+      "avg_price_with": 1606020.6508244423,
+      "uplift": 559043.8842349999,
+      "z_score": 0.7854040821716689
+    },
+    "Underground Parking": {
+      "count": 3014,
+      "avg_price_with": 803467.0467816854,
+      "uplift": -243509.71980775695,
+      "z_score": -0.7803307317928941
+    },
+    "Commercial Area": {
+      "count": 1545,
+      "avg_price_with": 704565.3275080906,
+      "uplift": -342411.43908135174,
+      "z_score": -0.9732821611398706
+    },
+    "West Orientation": {
+      "count": 1872,
+      "avg_price_with": 942314.8125,
+      "uplift": -104661.95408944238,
+      "z_score": -0.5094469185108366
+    },
+    "Recently Refurbished Condition": {
+      "count": 683,
+      "avg_price_with": 1200068.3806734993,
+      "uplift": 153091.61408405693,
+      "z_score": -0.006584887763124119
+    },
+    "Mountain Views": {
+      "count": 5217,
+      "avg_price_with": 1176627.5192639448,
+      "uplift": 129650.75267450244,
+      "z_score": -0.052316627790675675
+    },
+    "Private Garden": {
+      "count": 3738,
+      "avg_price_with": 1798212.4505082932,
+      "uplift": 751235.6839188508,
+      "z_score": 1.1603589639486087
+    },
+    "Open Parking": {
+      "count": 785,
+      "avg_price_with": 950617.6496815287,
+      "uplift": -96359.1169079137,
+      "z_score": -0.4932485721769433
+    },
+    "Urban Views": {
+      "count": 2028,
+      "avg_price_with": 653053.599112426,
+      "uplift": -393923.16747701634,
+      "z_score": -1.0737785093841457
+    },
+    "Country Views": {
+      "count": 2355,
+      "avg_price_with": 1055569.6420382166,
+      "uplift": 8592.875448774197,
+      "z_score": -0.2884934163841917
+    },
+    "Private Pool": {
+      "count": 2883,
+      "avg_price_with": 2265422.960804717,
+      "uplift": 1218446.1942152749,
+      "z_score": 2.0718591525170567
+    },
+    "Guest Apartment": {
+      "count": 743,
+      "avg_price_with": 2279252.3068640647,
+      "uplift": 1232275.5402746224,
+      "z_score": 2.098839392180064
+    },
+    "Air Conditioning Climate Control": {
+      "count": 7902,
+      "avg_price_with": 1093702.886231334,
+      "uplift": 46726.119641891564,
+      "z_score": -0.21409770287444965
+    },
+    "Courtyard Views": {
+      "count": 455,
+      "avg_price_with": 912221.821978022,
+      "uplift": -134754.9446114204,
+      "z_score": -0.5681565706502298
+    },
+    "Part Furnished Furniture": {
+      "count": 1108,
+      "avg_price_with": 697889.8853790613,
+      "uplift": -349086.88121038105,
+      "z_score": -0.9863055555740574
+    },
+    "Gym": {
+      "count": 1478,
+      "avg_price_with": 2053208.8897158322,
+      "uplift": 1006232.1231263898,
+      "z_score": 1.6578419984687194
+    },
+    "Drinkable Water Utilities": {
+      "count": 4661,
+      "avg_price_with": 837595.0469856254,
+      "uplift": -209381.71960381698,
+      "z_score": -0.7137490134115614
+    },
+    "Panoramic Views": {
+      "count": 4121,
+      "avg_price_with": 1326362.693035671,
+      "uplift": 279385.92644622864,
+      "z_score": 0.23980787737438358
+    },
+    "Luxury": {
+      "count": 2891,
+      "avg_price_with": 1865027.5351089588,
+      "uplift": 818050.7685195165,
+      "z_score": 1.2907112588361616
+    },
+    "South West Orientation": {
+      "count": 2621,
+      "avg_price_with": 1068291.7581075926,
+      "uplift": 21314.9915181502,
+      "z_score": -0.26367331721975157
+    },
+    "Investment": {
+      "count": 4229,
+      "avg_price_with": 871930.3005438638,
+      "uplift": -175046.4660455786,
+      "z_score": -0.64676295594247
+    },
+    "Off Plan": {
+      "count": 184,
+      "avg_price_with": 1799521.722826087,
+      "uplift": 752544.9562366445,
+      "z_score": 1.1629132771291903
+    },
+    "With Planning Permission": {
+      "count": 229,
+      "avg_price_with": 1755505.4366812226,
+      "uplift": 708528.6700917803,
+      "z_score": 1.077040095261617
+    },
+    "Garage Parking": {
+      "count": 3374,
+      "avg_price_with": 1273972.0376407825,
+      "uplift": 226995.27105134015,
+      "z_score": 0.13759679432026395
+    },
+    "Telephone Utilities": {
+      "count": 2340,
+      "avg_price_with": 1073568.6923076923,
+      "uplift": 26591.92571824987,
+      "z_score": -0.2533783293878159
+    },
+    "Hot A/C Climate Control": {
+      "count": 3504,
+      "avg_price_with": 1025020.8521689498,
+      "uplift": -21955.914420492598,
+      "z_score": -0.34809230620520193
+    },
+    "Cold A/C Climate Control": {
+      "count": 3106,
+      "avg_price_with": 1016300.3361236317,
+      "uplift": -30676.4304658107,
+      "z_score": -0.3651055194025645
+    },
+    "Double Glazing": {
+      "count": 4747,
+      "avg_price_with": 1170160.7617442596,
+      "uplift": 123183.99515481724,
+      "z_score": -0.06493289084280547
+    },
+    "Electric Blinds Security": {
+      "count": 1377,
+      "avg_price_with": 1521676.9288307915,
+      "uplift": 474700.1622413491,
+      "z_score": 0.6208544481041456
+    },
+    "Private Parking": {
+      "count": 4077,
+      "avg_price_with": 1353253.5141035074,
+      "uplift": 306276.747514065,
+      "z_score": 0.29227028550501855
+    },
+    "Good Condition": {
+      "count": 3445,
+      "avg_price_with": 646999.7799709724,
+      "uplift": -399976.98661846993,
+      "z_score": -1.0855891539809321
+    },
+    "Cheap": {
+      "count": 972,
+      "avg_price_with": 479098.4526748971,
+      "uplift": -567878.3139145453,
+      "z_score": -1.4131547547508443
+    },
+    "Beachside": {
+      "count": 1817,
+      "avg_price_with": 1193897.5321959273,
+      "uplift": 146920.76560648496,
+      "z_score": -0.018623849702070077
+    },
+    "Tennis Court": {
+      "count": 573,
+      "avg_price_with": 1191217.37521815,
+      "uplift": 144240.6086287076,
+      "z_score": -0.023852678114100367
+    },
+    "nan": {
+      "count": 581,
+      "avg_price_with": 1191608.3339070568,
+      "uplift": 144631.56731761445,
+      "z_score": -0.023089940738104733
+    },
+    "Alarm System Security": {
+      "count": 2194,
+      "avg_price_with": 1841988.64721969,
+      "uplift": 795011.8806302476,
+      "z_score": 1.2457637454718917
+    },
+    "Port": {
+      "count": 313,
+      "avg_price_with": 834931.5207667731,
+      "uplift": -212045.24582266924,
+      "z_score": -0.7189453961924207
+    },
+    "Marina": {
+      "count": 279,
+      "avg_price_with": 821618.5627240144,
+      "uplift": -225358.203865428,
+      "z_score": -0.7449181932484618
+    },
+    "Port Views": {
+      "count": 327,
+      "avg_price_with": 1123398.4342507645,
+      "uplift": 76421.66766132216,
+      "z_score": -0.15616343764959142
+    },
+    "Paddle Tennis": {
+      "count": 601,
+      "avg_price_with": 736085.5241264559,
+      "uplift": -310891.2424629865,
+      "z_score": -0.9117881139637356
+    },
+    "Easy Maintenance Garden": {
+      "count": 823,
+      "avg_price_with": 1201967.4362089916,
+      "uplift": 154990.66961954918,
+      "z_score": -0.0028799422609244586
+    },
+    "Utility Room": {
+      "count": 3709,
+      "avg_price_with": 1353876.814774872,
+      "uplift": 306900.04818542965,
+      "z_score": 0.2934863084046816
+    },
+    "Landscaped Garden": {
+      "count": 934,
+      "avg_price_with": 1491491.271948608,
+      "uplift": 444514.5053591657,
+      "z_score": 0.5619640093537072
+    },
+    "Country": {
+      "count": 865,
+      "avg_price_with": 900219.3225433526,
+      "uplift": -146757.44404608977,
+      "z_score": -0.5915727401431907
+    },
+    "WiFi": {
+      "count": 2957,
+      "avg_price_with": 997738.2029083531,
+      "uplift": -49238.56368108932,
+      "z_score": -0.4013191480626401
+    },
+    "Mountain Pueblo": {
+      "count": 618,
+      "avg_price_with": 818601.2281553398,
+      "uplift": -228375.53843410255,
+      "z_score": -0.7508048352817842
+    },
+    "Fair Condition": {
+      "count": 270,
+      "avg_price_with": 575767.1037037037,
+      "uplift": -471209.66288573865,
+      "z_score": -1.2245599100297557
+    },
+    "Forest Views": {
+      "count": 604,
+      "avg_price_with": 1104835.3079470198,
+      "uplift": 57858.54135757743,
+      "z_score": -0.19237900376677503
+    },
+    "Not Furnished Furniture": {
+      "count": 1990,
+      "avg_price_with": 849668.2100502512,
+      "uplift": -197308.55653919117,
+      "z_score": -0.6901949833383892
+    },
+    "Safe Security": {
+      "count": 824,
+      "avg_price_with": 1489898.1262135922,
+      "uplift": 442921.35962414986,
+      "z_score": 0.5588558758552492
+    },
+    "Recently Renovated Condition": {
+      "count": 1250,
+      "avg_price_with": 1084811.3376,
+      "uplift": 37834.571010557585,
+      "z_score": -0.23144459057392458
+    },
+    "Optional Furniture": {
+      "count": 2157,
+      "avg_price_with": 1145100.3583681039,
+      "uplift": 98123.59177866147,
+      "z_score": -0.11382426186199501
+    },
+    "Suburban": {
+      "count": 602,
+      "avg_price_with": 908344.4651162791,
+      "uplift": -138632.3014731633,
+      "z_score": -0.5757210655251065
+    },
+    "Gas Utilities": {
+      "count": 615,
+      "avg_price_with": 1019643.1853658537,
+      "uplift": -27333.58122358867,
+      "z_score": -0.3585838174127953
+    },
+    "Barbeque": {
+      "count": 1923,
+      "avg_price_with": 1786427.9859594384,
+      "uplift": 739451.219369996,
+      "z_score": 1.1373681676764007
+    },
+    "Games Room": {
+      "count": 608,
+      "avg_price_with": 3190549.611842105,
+      "uplift": 2143572.845252663,
+      "z_score": 3.0
+    },
+    "Beach Views": {
+      "count": 558,
+      "avg_price_with": 1237593.1129032257,
+      "uplift": 190616.34631378332,
+      "z_score": 0.06662365474520972
+    },
+    "Wood Flooring": {
+      "count": 410,
+      "avg_price_with": 1946499.1609756097,
+      "uplift": 899522.3943861673,
+      "z_score": 1.4496576025160473
+    },
+    "Sauna": {
+      "count": 806,
+      "avg_price_with": 2268397.210918114,
+      "uplift": 1221420.4443286718,
+      "z_score": 2.077661739315652
+    },
+    "South East Orientation": {
+      "count": 1881,
+      "avg_price_with": 1006465.6905901117,
+      "uplift": -40511.07599933073,
+      "z_score": -0.38429233361318643
+    },
+    "Central Heating Climate Control": {
+      "count": 1187,
+      "avg_price_with": 1586725.8374052232,
+      "uplift": 539749.0708157808,
+      "z_score": 0.7477610375859362
+    },
+    "Indoor Pool": {
+      "count": 414,
+      "avg_price_with": 2129090.434782609,
+      "uplift": 1082113.6681931666,
+      "z_score": 1.8058824237437192
+    },
+    "U/F Heating Climate Control": {
+      "count": 977,
+      "avg_price_with": 2679511.3172978507,
+      "uplift": 1632534.5507084085,
+      "z_score": 2.8797211477192195
+    },
+    "Jacuzzi": {
+      "count": 1021,
+      "avg_price_with": 2358429.269343781,
+      "uplift": 1311452.5027543386,
+      "z_score": 2.253308982739467
+    },
+    "Guest House": {
+      "count": 245,
+      "avg_price_with": 2572973.0367346937,
+      "uplift": 1525996.2701452514,
+      "z_score": 2.6718712370623208
+    },
+    "Bargain": {
+      "count": 1473,
+      "avg_price_with": 655627.471826205,
+      "uplift": -391349.29476323735,
+      "z_score": -1.0687570353114153
+    },
+    "Distressed": {
+      "count": 428,
+      "avg_price_with": 780422.4439252337,
+      "uplift": -266554.3226642087,
+      "z_score": -0.8252893947215468
+    },
+    "Covered Parking": {
+      "count": 1511,
+      "avg_price_with": 1287687.6386499007,
+      "uplift": 240710.8720604583,
+      "z_score": 0.16435512408944866
+    },
+    "Stables": {
+      "count": 109,
+      "avg_price_with": 1440292.2018348624,
+      "uplift": 393315.43524541997,
+      "z_score": 0.46207763900300663
+    },
+    "Not Fitted Kitchen": {
+      "count": 201,
+      "avg_price_with": 660451.432835821,
+      "uplift": -386525.33375362144,
+      "z_score": -1.0593457714956203
+    },
+    "Holiday Homes": {
+      "count": 3163,
+      "avg_price_with": 799523.9743914006,
+      "uplift": -247452.7921980418,
+      "z_score": -0.7880234337935478
+    },
+    "Street Parking": {
+      "count": 1525,
+      "avg_price_with": 547560.9842622951,
+      "uplift": -499415.7823271473,
+      "z_score": -1.2795883878208831
+    },
+    "Village": {
+      "count": 925,
+      "avg_price_with": 642096.4097297298,
+      "uplift": -404880.3568597126,
+      "z_score": -1.0951553405307124
+    },
+    "Bar": {
+      "count": 466,
+      "avg_price_with": 2004410.4098712446,
+      "uplift": 957433.6432818022,
+      "z_score": 1.5626390383470072
+    },
+    "East Orientation": {
+      "count": 1667,
+      "avg_price_with": 825349.6916616677,
+      "uplift": -221627.07492777472,
+      "z_score": -0.7376389804411848
+    },
+    "North Orientation": {
+      "count": 572,
+      "avg_price_with": 850643.2849650349,
+      "uplift": -196333.48162440746,
+      "z_score": -0.6882926696080542
+    },
+    "Restoration Required Condition": {
+      "count": 254,
+      "avg_price_with": 790805.0590551181,
+      "uplift": -256171.70753432426,
+      "z_score": -0.8050335241018578
+    },
+    "Beachfront": {
+      "count": 1255,
+      "avg_price_with": 1170776.3482071713,
+      "uplift": 123799.58161772892,
+      "z_score": -0.06373191790949499
+    },
+    "New Construction Condition": {
+      "count": 790,
+      "avg_price_with": 2184675.8658227846,
+      "uplift": 1137699.0992333423,
+      "z_score": 1.9143263259209908
+    },
+    "Reduced": {
+      "count": 510,
+      "avg_price_with": 828502.2549019608,
+      "uplift": -218474.51168748154,
+      "z_score": -0.7314885152340171
+    },
+    "Staff Accommodation": {
+      "count": 396,
+      "avg_price_with": 2699256.452020202,
+      "uplift": 1652279.6854307596,
+      "z_score": 2.9182427426450563
+    },
+    "Solarium": {
+      "count": 1808,
+      "avg_price_with": 1551173.7787610618,
+      "uplift": 504197.01217161946,
+      "z_score": 0.6784010650596555
+    },
+    "Golf": {
+      "count": 1925,
+      "avg_price_with": 955740.107012987,
+      "uplift": -91236.65957645536,
+      "z_score": -0.48325495961759446
+    },
+    "Golf Views": {
+      "count": 1569,
+      "avg_price_with": 1365617.6915232632,
+      "uplift": 318640.92493382085,
+      "z_score": 0.3163920674453497
+    },
+    "Frontline Golf": {
+      "count": 846,
+      "avg_price_with": 1091674.6442080378,
+      "uplift": 44697.877618595376,
+      "z_score": -0.21805468360573493
+    },
+    "Day Care": {
+      "count": 39,
+      "avg_price_with": 1420146.1538461538,
+      "uplift": 373169.3872567114,
+      "z_score": 0.42277388590685666
+    },
+    "Restaurant On Site": {
+      "count": 631,
+      "avg_price_with": 916519.4770206022,
+      "uplift": -130457.28956884018,
+      "z_score": -0.5597720987785918
+    },
+    "North East Orientation": {
+      "count": 331,
+      "avg_price_with": 660471.8700906344,
+      "uplift": -386504.89649880794,
+      "z_score": -1.05930589961516
+    },
+    "North West Orientation": {
+      "count": 253,
+      "avg_price_with": 708693.5968379447,
+      "uplift": -338283.1697514977,
+      "z_score": -0.9652281508175518
+    },
+    "Courtesy Bus": {
+      "count": 370,
+      "avg_price_with": 630286.3945945946,
+      "uplift": -416690.3719948478,
+      "z_score": -1.1181959844919156
+    },
+    "Room For Pool Pool": {
+      "count": 255,
+      "avg_price_with": 787613.1019607843,
+      "uplift": -259363.6646286581,
+      "z_score": -0.8112608443981023
+    },
+    "Heated pool": {
+      "count": 829,
+      "avg_price_with": 2131322.5500603137,
+      "uplift": 1084345.7834708714,
+      "z_score": 1.8102371491869538
+    },
+    "Renovation Required Condition": {
+      "count": 523,
+      "avg_price_with": 800153.3021032505,
+      "uplift": -246823.46448619186,
+      "z_score": -0.7867956524928689
+    },
+    "Children`s Pool Pool": {
+      "count": 949,
+      "avg_price_with": 565670.363540569,
+      "uplift": -481306.4030488734,
+      "z_score": -1.2442580554263238
+    },
+    "Near Mosque": {
+      "count": 159,
+      "avg_price_with": 1604841.5534591195,
+      "uplift": 557864.7868696771,
+      "z_score": 0.7831037326565212
+    },
+    "Near Church": {
+      "count": 752,
+      "avg_price_with": 713832.0997340425,
+      "uplift": -333144.66685539985,
+      "z_score": -0.9552032343066174
+    },
+    "Fiber Optic": {
+      "count": 2514,
+      "avg_price_with": 892301.2012728719,
+      "uplift": -154675.56531657046,
+      "z_score": -0.6070205283930139
+    },
+    "Pre Installed A/C Climate Control": {
+      "count": 651,
+      "avg_price_with": 1098689.5637480798,
+      "uplift": 51712.79715863743,
+      "z_score": -0.2043689887366618
+    },
+    "Partially Fitted Kitchen": {
+      "count": 840,
+      "avg_price_with": 1107212.638095238,
+      "uplift": 60235.87150579563,
+      "z_score": -0.1877409726638028
+    },
+    "Domotics": {
+      "count": 532,
+      "avg_price_with": 2742716.2838345864,
+      "uplift": 1695739.5172451441,
+      "z_score": 3.0
+    },
+    "Front Line Beach Complex": {
+      "count": 516,
+      "avg_price_with": 1100347.2054263565,
+      "uplift": 53370.43883691414,
+      "z_score": -0.20113502745148112
+    },
+    "Contemporary": {
+      "count": 1149,
+      "avg_price_with": 1386437.0748476936,
+      "uplift": 339460.30825825117,
+      "z_score": 0.3570094581244615
+    },
+    "Basement": {
+      "count": 1016,
+      "avg_price_with": 1835163.7539370079,
+      "uplift": 788186.9873475655,
+      "z_score": 1.232448780639064
+    },
+    "Car Hire Facility": {
+      "count": 31,
+      "avg_price_with": 1103741.7741935484,
+      "uplift": 56765.00760410598,
+      "z_score": -0.19451242371458996
+    },
+    "Kitchen-Lounge Kitchen": {
+      "count": 113,
+      "avg_price_with": 1374411.2389380531,
+      "uplift": 327434.47234861075,
+      "z_score": 0.3335477605432666
+    },
+    "Lake Views": {
+      "count": 181,
+      "avg_price_with": 1465539.0110497237,
+      "uplift": 418562.24446028133,
+      "z_score": 0.5113326768348768
+    },
+    "Repossession": {
+      "count": 94,
+      "avg_price_with": 359723.9893617021,
+      "uplift": -687252.7772277403,
+      "z_score": -1.6460473019480368
+    },
+    "Ski Views": {
+      "count": 13,
+      "avg_price_with": 1341923.076923077,
+      "uplift": 294946.3103336346,
+      "z_score": 0.2701652698880266
+    },
+    "Solar water heating Utilities": {
+      "count": 277,
+      "avg_price_with": 1536551.4223826714,
+      "uplift": 489574.655793229,
+      "z_score": 0.6498737089696528
+    },
+    "Handicap access": {
+      "count": 96,
+      "avg_price_with": 656295.3645833334,
+      "uplift": -390681.402006109,
+      "z_score": -1.0674540158787407
+    },
+    "Photovoltaic solar panels Utilities": {
+      "count": 256,
+      "avg_price_with": 1759332.59765625,
+      "uplift": 712355.8310668076,
+      "z_score": 1.084506660917869
+    }
+  },
+  "location_mean_price": {
+    "Alameda, Costa del Sol": 499950.0,
+    "Alaska, M\u00e1laga Ciudad": 308000.0,
+    "Algatocin, Costa del Sol": 148000.0,
+    "Algeciras, Costa del Sol": 530666.6666666666,
+    "Alhaurin Golf, Costa del Sol": 333867.64705882355,
+    "Alhaur\u00edn de la Torre, Costa del Sol": 726379.5308641975,
+    "Alhaur\u00edn el Grande, Costa del Sol": 426276.9817351598,
+    "Almog\u00eda, Costa del Sol": 808000.0,
+    "Aloha, Costa del Sol": 1975700.0,
+    "Alora, Costa del Sol": 442828.5714285714,
+    "Alozaina, Costa del Sol": 791250.0,
+    "Alpandeire, Costa del Sol": 1600000.0,
+    "Altos de los Monteros, Costa del Sol": 1184988.0952380951,
+    "Antequera, Costa del Sol": 1118485.125,
+    "Archidona, Costa del Sol": 1476333.3333333333,
+    "Ardales, Costa del Sol": 369916.6666666667,
+    "Arriate, Costa del Sol": 212142.85714285713,
+    "Arroyo de la Miel, Costa del Sol": 379162.1666666667,
+    "Artola, Costa del Sol": 1231928.5714285714,
+    "Atalaya, Costa del Sol": 978896.6666666666,
+    "Bah\u00eda de Marbella, Costa del Sol": 1596579.1666666667,
+    "Bailen Miraflores, Costa del Sol": 182945.0,
+    "Bajondillo, Costa del Sol": 289250.0,
+    "Bel Air, Costa del Sol": 570880.7142857143,
+    "Benadalid, Costa del Sol": 475000.0,
+    "Benahav\u00eds, Costa del Sol": 1816683.331300813,
+    "Benalmadena Costa, Costa del Sol": 636595.1240875912,
+    "Benalmadena Pueblo, Costa del Sol": 757444.1666666666,
+    "Benalmadena, Costa del Sol": 829881.7857142857,
+    "Benamara, Costa del Sol": 1189750.0,
+    "Benaoj\u00e1n, Costa del Sol": 1328833.3333333333,
+    "Benarrab\u00e1, Costa del Sol": 130000.0,
+    "Benavista, Costa del Sol": 261800.0,
+    "Cabopino, Costa del Sol": 716703.8461538461,
+    "Calahonda, Costa del Sol": 450862.23229461757,
+    "Calanova Golf, Costa del Sol": 432286.84210526315,
+    "Calypso, Costa del Sol": 427356.6666666667,
+    "Campanillas, M\u00e1laga Ciudad": 592775.0,
+    "Campillos, Costa del Sol": 462136.25,
+    "Campo Mijas, Costa del Sol": 705444.4444444445,
+    "Cancelada, Costa del Sol": 1116198.3870967743,
+    "Capuchinos, M\u00e1laga Ciudad": 575000.0,
+    "Carib Playa, Costa del Sol": 1334888.888888889,
+    "Carratraca, Costa del Sol": 298000.0,
+    "Carvajal, Costa del Sol": 649315.7894736842,
+    "Casabermeja, Costa del Sol": 349375.0,
+    "Casarabonela, Costa del Sol": 695568.1818181818,
+    "Casares Playa, Costa del Sol": 391223.9743589744,
+    "Casares Pueblo, Costa del Sol": 524000.0,
+    "Casares, Costa del Sol": 1508293.2465753425,
+    "Ca\u00f1ete la Real, Costa del Sol": 500000.0,
+    "Centro Hist\u00f3rico, M\u00e1laga Ciudad": 634180.0,
+    "Cerrado de Calder\u00f3n, M\u00e1laga Ciudad": 1225000.0,
+    "Cerros del Aguila, Costa del Sol": 876737.7027027027,
+    "Churriana, M\u00e1laga Ciudad": 1188261.1764705882,
+    "Ciudad Jard\u00edn, M\u00e1laga Ciudad": 534025.0,
+    "Conde de Ure\u00f1a, M\u00e1laga Ciudad": 285000.0,
+    "Cortes de la Frontera, Costa del Sol": 394271.4285714286,
+    "Cortijo Blanco, Costa del Sol": 2849714.285714286,
+    "Cortijo de Maza, M\u00e1laga Ciudad": 971500.0,
+    "Costabella, Costa del Sol": 1125999.7727272727,
+    "Costalita, Costa del Sol": 869157.4468085107,
+    "Co\u00edn, Costa del Sol": 585970.5829596412,
+    "Cruz del Humilladero, M\u00e1laga Ciudad": 670000.0,
+    "C\u00e1rtama, Costa del Sol": 581955.8333333334,
+    "Diana Park, Costa del Sol": 296900.0,
+    "Do\u00f1a Julia, Costa del Sol": 301388.8888888889,
+    "El Atabal, M\u00e1laga Ciudad": 419000.0,
+    "El Burgo, Costa del Sol": 275000.0,
+    "El Candado, M\u00e1laga Ciudad": 1942500.0,
+    "El Chaparral, Costa del Sol": 821027.9411764706,
+    "El Chorro, Costa del Sol": 378750.0,
+    "El Cortijuelo, M\u00e1laga Ciudad": 550000.0,
+    "El Coto, Costa del Sol": 475562.5,
+    "El Faro, Costa del Sol": 687137.0370370371,
+    "El Madro\u00f1al, Costa del Sol": 3478718.75,
+    "El Olivar, M\u00e1laga Ciudad": 580000.0,
+    "El Padron, Costa del Sol": 1033000.0,
+    "El Palo, M\u00e1laga Ciudad": 215000.0,
+    "El Paraiso, Costa del Sol": 1501908.9318181819,
+    "El Pinillo, Costa del Sol": 295857.14285714284,
+    "El Presidente, Costa del Sol": 830000.0,
+    "El Rosario, Costa del Sol": 1438810.3448275863,
+    "El Torcal, M\u00e1laga Ciudad": 232000.0,
+    "Elviria, Costa del Sol": 1139350.438247012,
+    "Estacion de Cartama, Costa del Sol": 477816.6666666667,
+    "Estaci\u00f3n de Gaucin, Costa del Sol": 590000.0,
+    "Estepona, Costa del Sol": 887901.1638418079,
+    "Finca El Pato, M\u00e1laga Ciudad": 890000.0,
+    "Fuengirola, Costa del Sol": 492205.05396825395,
+    "Fuente de Piedra, Costa del Sol": 101130.0,
+    "Gauc\u00edn, Costa del Sol": 869156.4102564103,
+    "Genalguacil, Costa del Sol": 252000.0,
+    "Gibralgalia, Costa del Sol": 357000.0,
+    "Guadalmar, M\u00e1laga Ciudad": 2000000.0,
+    "Guadalmina Alta, Costa del Sol": 960261.7647058824,
+    "Guadalmina Baja, Costa del Sol": 3055915.254237288,
+    "Guadiaro, Costa del Sol": 173700.0,
+    "Guaro, Costa del Sol": 399065.9090909091,
+    "Hacienda Las Chapas, Costa del Sol": 2378065.5172413792,
+    "Hacienda Paredes, M\u00e1laga Ciudad": 1200000.0,
+    "Hacienda del Sol, Costa del Sol": 388363.63636363635,
+    "Huelin, M\u00e1laga Ciudad": 289500.0,
+    "Ist\u00e1n, Costa del Sol": 1441383.8709677418,
+    "Jimera de L\u00edbar, Costa del Sol": 445000.0,
+    "Jubrique, Costa del Sol": 321255.55555555556,
+    "J\u00fazcar, Costa del Sol": 490000.0,
+    "La Alcaidesa, Costa del Sol": 629965.5172413794,
+    "La Cala Golf, Costa del Sol": 660680.9223300971,
+    "La Cala Hills, Costa del Sol": 535867.0689655172,
+    "La Cala de Mijas, Costa del Sol": 687092.9145728643,
+    "La Cala, Costa del Sol": 597206.8965517242,
+    "La Campana, Costa del Sol": 591583.3333333334,
+    "La Capellania, Costa del Sol": 1533678.2608695652,
+    "La Carihuela, Costa del Sol": 366615.3846153846,
+    "La Colina, Costa del Sol": 280000.0,
+    "La Duquesa, Costa del Sol": 317542.75330396474,
+    "La Goleta, M\u00e1laga Ciudad": 209000.0,
+    "La Heredia, Costa del Sol": 809045.4545454546,
+    "La Luz, M\u00e1laga Ciudad": 265000.0,
+    "La L\u00ednea, Costa del Sol": 334590.0,
+    "La Mairena, Costa del Sol": 1012684.3965517242,
+    "La Palmilla, M\u00e1laga Ciudad": 72400.0,
+    "La Quinta, Costa del Sol": 1810412.7567567567,
+    "La Trinidad, M\u00e1laga Ciudad": 163400.0,
+    "La Victoria, M\u00e1laga Ciudad": 220000.0,
+    "La Zagaleta, Costa del Sol": 7112142.857142857,
+    "Las Brisas, Costa del Sol": 2237484.6153846155,
+    "Las Chapas, Costa del Sol": 2072111.6,
+    "Las Delicias, M\u00e1laga Ciudad": 499000.0,
+    "Las Lagunas, Costa del Sol": 309623.4337349398,
+    "Lauro Golf, Costa del Sol": 315396.0,
+    "Los Alamos, Costa del Sol": 1395333.3333333333,
+    "Los Almendros, Costa del Sol": 2300463.0,
+    "Los Arqueros, Costa del Sol": 1023057.1428571428,
+    "Los Barrios, Costa del Sol": 477125.0,
+    "Los Boliches, Costa del Sol": 335810.7972972973,
+    "Los Castillejos, M\u00e1laga Ciudad": 249000.0,
+    "Los Flamingos, Costa del Sol": 2511530.612244898,
+    "Los Monteros, Costa del Sol": 3198386.9565217393,
+    "Los Pacos, Costa del Sol": 437421.6,
+    "Malagueta, M\u00e1laga Ciudad": 1152500.0,
+    "Manilva, Costa del Sol": 768018.680952381,
+    "Marbella, Costa del Sol": 1365528.9185185186,
+    "Marbesa, Costa del Sol": 2248805.5555555555,
+    "Martiricos, M\u00e1laga Ciudad": 168000.0,
+    "Mijas Costa, Costa del Sol": 685872.4669421487,
+    "Mijas Golf, Costa del Sol": 428661.08602150535,
+    "Mijas, Costa del Sol": 908581.9816272965,
+    "Miraflores, Costa del Sol": 344883.94736842107,
+    "Mollina, Costa del Sol": 226500.0,
+    "Monda, Costa del Sol": 446354.0540540541,
+    "Monte Halcones, Costa del Sol": 2023884.6153846155,
+    "Montemar, Costa del Sol": 379000.0,
+    "Montes de M\u00e1laga, M\u00e1laga Ciudad": 975000.0,
+    "M\u00e1laga Centro, Costa del Sol": 831721.8181818182,
+    "M\u00e1laga Este, Costa del Sol": 1572140.0,
+    "M\u00e1laga, Costa del Sol": 1202023.8157894737,
+    "Nag\u00fceles, Costa del Sol": 1677565.7894736843,
+    "New Golden Mile, Costa del Sol": 1342712.4060150376,
+    "Nueva Andaluc\u00eda, Costa del Sol": 1539586.4247538678,
+    "Nuevo San Andr\u00e9s, M\u00e1laga Ciudad": 56000.0,
+    "Oj\u00e9n, Costa del Sol": 1081959.1836734693,
+    "Olletas, M\u00e1laga Ciudad": 424200.0,
+    "Parque Clavero, M\u00e1laga Ciudad": 820000.0,
+    "Parque Tecnol\u00f3gico, M\u00e1laga Ciudad": 200000.0,
+    "Paseo Mar\u00edtimo Oeste, M\u00e1laga Ciudad": 751950.0,
+    "Pedregalejo, M\u00e1laga Ciudad": 547500.0,
+    "Pinares de San Ant\u00f3n, M\u00e1laga Ciudad": 1489000.0,
+    "Pizarra, Costa del Sol": 676805.5555555555,
+    "Playamar, Costa del Sol": 421171.4285714286,
+    "Pol\u00edgonos, M\u00e1laga Ciudad": 4100000.0,
+    "Pueblo Nuevo de Guadiaro, Costa del Sol": 533750.0,
+    "Puerta Blanca, M\u00e1laga Ciudad": 716000.0,
+    "Puerto Ban\u00fas, Costa del Sol": 1469941.1016949152,
+    "Puerto de Cabopino, Costa del Sol": 607368.75,
+    "Puerto de la Torre, Costa del Sol": 513333.3333333333,
+    "Punta Chullera, Costa del Sol": 262400.0,
+    "Recinto Ferial, M\u00e1laga Ciudad": 297450.0,
+    "Reserva de Marbella, Costa del Sol": 340131.25,
+    "Riviera del Sol, Costa del Sol": 417034.01492537314,
+    "Ronda, Costa del Sol": 2613514.285714286,
+    "R\u00edo Real, Costa del Sol": 1025800.0,
+    "San Diego, Costa del Sol": 770375.0,
+    "San Enrique, Costa del Sol": 737787.5,
+    "San Luis de Sabinillas, Costa del Sol": 243617.8947368421,
+    "San Mart\u00edn de Tesorillo, Costa del Sol": 1219730.0,
+    "San Pedro de Alc\u00e1ntara, Costa del Sol": 903148.5150214592,
+    "San Roque Club, Costa del Sol": 771758.0,
+    "San Roque, Costa del Sol": 996269.75,
+    "Santa Clara, Costa del Sol": 1664000.0,
+    "Selwo, Costa del Sol": 503802.0408163265,
+    "Sierra Blanca, Costa del Sol": 5227449.275362318,
+    "Sierra Blanquilla, M\u00e1laga Ciudad": 379000.0,
+    "Sierrezuela, Costa del Sol": 715704.5454545454,
+    "Soho, M\u00e1laga Ciudad": 250000.0,
+    "Sotogrande Alto, Costa del Sol": 1907738.0392156863,
+    "Sotogrande Costa, Costa del Sol": 1512836.8421052631,
+    "Sotogrande Marina, Costa del Sol": 577136.3636363636,
+    "Sotogrande Playa, Costa del Sol": 588000.0,
+    "Sotogrande Puerto, Costa del Sol": 890666.6666666666,
+    "Sotogrande, Costa del Sol": 1989160.3544303798,
+    "Teatinos, M\u00e1laga Ciudad": 2409187.5,
+    "Teba, Costa del Sol": 74500.0,
+    "The Golden Mile, Costa del Sol": 3624859.728506787,
+    "Tolox, Costa del Sol": 207766.0,
+    "Torre Real, Costa del Sol": 2149500.0,
+    "Torreblanca, Costa del Sol": 514448.45360824745,
+    "Torreguadiaro, Costa del Sol": 553875.0,
+    "Torremar, Costa del Sol": 59500.0,
+    "Torremolinos Centro, Costa del Sol": 903893.3333333334,
+    "Torremolinos, Costa del Sol": 620409.533898305,
+    "Torremuelle, Costa del Sol": 1114763.1578947369,
+    "Torrenueva, Costa del Sol": 963150.0,
+    "Torrequebrada, Costa del Sol": 596234.4117647059,
+    "Valle Romano, Costa del Sol": 570737.7916666666,
+    "Valle de Abdalajis, Costa del Sol": 685000.0,
+    "Valle del Sol, Costa del Sol": 1425000.0,
+    "Valtocado, Costa del Sol": 1073750.0,
+    "Villafranco del Guadalhorce, Costa del Sol": 225000.0,
+    "Villanueva De La Concepcion, Costa del Sol": 259498.75,
+    "Villanueva de Algaidas, Costa del Sol": 89000.0,
+    "Villanueva del Rosario, Costa del Sol": 539900.0,
+    "Villanueva del Trabuco, Costa del Sol": 680000.0,
+    "Yunquera, Costa del Sol": 134142.85714285713,
+    "Zalea, Costa del Sol": 209266.66666666666
+  },
+  "global_avg_price": 1046976.7665894424
+}

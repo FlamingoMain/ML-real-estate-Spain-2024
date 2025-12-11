@@ -1,0 +1,83 @@
+pradiniame faile:
+reference, location, price, bedrooms, bathrooms, indoor_area_sqm, outdoor_area_sqm, features
+
+papildoma data:
+nuotraukos saugomos data/images/reference/ (nuotrauku vienam objektui daugiau nei viena)
+descriptions data/descriptions/reference.txt
+
+
+
+kaip skaiciuojam wealth score:
+pirma pildome features sarasa (paskaičiuojam, kokia yra vidutinė kaina objektų, kurie turi tą savybę):
+duomenys = readcsv
+features = {}
+for row in duomenys
+    for feature in row.features
+        features[feature].price.append(row.price)
+
+tada suskaiciuojam vidurki to feature kainu, dar counts issisaugom kiek kartu tas feature buvo paminetas
+
+skaiciuojam to feature 'uplift': to feature kainu vidurkis minus bendras kainu vidurkis
+ir taip gauname kiek tas feature pakelia arba sumazina kaina nuo vidurkio
+uplift keiciam i z_score (z-score - kiek standard-deviation kartu uplift nukrypes nuo vidurkio, 
+jei z_score 2 - tai nuo vidurkio nukrypes per 2 std)
+
+tada kiekvienam objektui paskaiciuojam wealth_score, tai yra to objekto features z_scores vidurkis
+
+wealth_score gera koreliacija su kaina
+
+
+
+
+location encoding:
+kiekvienam location paskaiciuojam vidutine to location kaina
+ir tada kiekvienam objektui vietoj lokacijos irasom vidutine tos lokacijos kaina
+
+
+
+nuotrauku apdorojimas:
+kiekvienam objektui paimam visas jo nuotraukas, skaiciuojam kmeans ir 
+dedam kiekvienos nuotraukos kmeans rezultatus i spalvu grupes green, blue, beige, brow etc. 
+is visu nuotrauku gaunamos proporcijos, kiek procentu nuotraukose dominuoja tos spalvos
+
+taip pat skaiciuojamas brightness ir saturation
+
+
+
+
+
+description features:
+is kiekvieno objekto description paimam word count ir 
+special character count (visi simboliai be raidziu, skaiciu, kableliu ir tasku)
+
+
+
+data cleaning:
+jeigu bathroom, bedroom, outdooor size, indoor size yra tuscias pakeiciam i 0
+bedrooms ir bathrooms ribojam iki max 20
+indoor ribojam iki max 2000
+outdoor ribojam iki max 50000
+
+
+galutiniai stulpeliai:
+"reference",
+            "location_encoded",
+            "wealth_score",
+            "white_ratio",
+            "blue_ratio",
+            "green_ratio",
+            "dark_ratio",
+            "mean_brightness",
+            "mean_saturation",
+            "description_length_words",
+            "special_char_count",
+            "bedrooms",
+            "bathrooms",
+            "indoor_area_sqm",
+            "outdoor_area_sqm",
+            "price",
+
+
+
+pagrindine programa create_train_data.py
+dar yra process_one.py kuris viena objekta apdoroja
