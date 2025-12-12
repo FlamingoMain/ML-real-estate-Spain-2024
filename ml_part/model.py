@@ -64,10 +64,10 @@ model = HistGradientBoostingRegressor(
 
 # from sklearn import svm
 # from sklearn import datasets
-
+#
 # iris = datasets.load_iris()
 # X, y = iris.data, iris.target
-
+#
 # clf = svm.SVC()
 # clf.fit(X, y)
 
@@ -126,7 +126,10 @@ joblib.dump(model, "model.pkl")
 # load
 clf2 = joblib.load("model.pkl")
 
-xx = clf2.predict(X_test)
-
-print("test MAE:", mean_absolute_error(y_test_log, xx))
+dff = pd.read_csv("testing_data.csv")
+dff = dff.drop(columns=['reference', 'price'])
+test = dff['log_price']
+testll = dff.drop(columns=['log_price'])
+xx = clf2.predict(testll)
+print("test MAE:", mean_absolute_error(test, xx))
 #############################################
