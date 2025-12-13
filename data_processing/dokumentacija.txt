@@ -36,11 +36,10 @@ ir tada kiekvienam objektui vietoj lokacijos irasom vidutine tos lokacijos kaina
 
 
 nuotrauku apdorojimas:
-kiekvienam objektui paimam visas jo nuotraukas, skaiciuojam kmeans ir 
-dedam kiekvienos nuotraukos kmeans rezultatus i spalvu grupes green, blue, beige, brow etc. 
-is visu nuotrauku gaunamos proporcijos, kiek procentu nuotraukose dominuoja tos spalvos
-
-taip pat skaiciuojamas brightness ir saturation
+kiekvienam objektui paimam visas jo nuotraukas, 
+per efficientnet b0 gaunamas 1280 dimensional embedding kiekvienai nuotraukai
+poto vidurkis visu nuotrauku
+poto per pca sumažinam iki 10 komponentu (img_pca_1 iki img_pca_10)
 
 
 
@@ -63,12 +62,16 @@ galutiniai stulpeliai:
 "reference",
             "location_encoded",
             "wealth_score",
-            "white_ratio",
-            "blue_ratio",
-            "green_ratio",
-            "dark_ratio",
-            "mean_brightness",
-            "mean_saturation",
+            "img_pca_1",
+            "img_pca_2",
+            "img_pca_3",
+            "img_pca_4",
+            "img_pca_5",
+            "img_pca_6",
+            "img_pca_7",
+            "img_pca_8",
+            "img_pca_9",
+            "img_pca_10",
             "description_length_words",
             "special_char_count",
             "bedrooms",

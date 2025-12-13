@@ -4,11 +4,13 @@ import pandas as pd
 from functions.efficientnet_process_one import get_efficientnet_features
 from functions.description_features import extract_description_features
 from functions.clean_data import fill_missing_numeric, remove_outliers
+from functions.title_encoding import extract_type
 
 COLUMNS = [
     "reference",
     "location",
     "title",
+    "type",
     "bedrooms",
     "bathrooms",
     "indoor_area_sqm",
@@ -34,7 +36,7 @@ def process_row(
 
     row_data should contain keys in COLUMNS.
     """
-    row = _normalize_row_dict(row_data)
+    row = row_data
     df = pd.DataFrame([row], columns=COLUMNS)
 
     # numeric conversions
@@ -54,9 +56,13 @@ def process_row(
     loc_means = config["location_mean_price"]
     global_avg = config["global_avg_price"]
 
-    df["location_encoded"] = df["location"].apply(
-        lambda loc: loc_means.get(loc, global_avg)
-    )
+    #check if location exists in loc_means, else use global_avg
+    df["location_encoded"] = df["location"].apply(lambda loc: loc_means.get(loc, global_avg))
+
+    # type encoding
+    type_means = config["type_mean_price"]
+    df["type"] = df["type"].fillna(df["title"].apply(extract_type))
+    df["type_encoded"] = df["type"].apply(lambda t: type_means.get(t, global_avg))
 
     # image features (EfficientNet + PCA)
     if image_folder is not None:
@@ -80,13 +86,11 @@ def process_row(
     # clean missing numeric
     df = fill_missing_numeric(df)
 
-    # clip outliers
-    df = remove_outliers(df)
-
     # final output order (matching create_train_data.py structure)
     df = df[
         [
             "location_encoded",
+            "type_encoded",
             "wealth_score",
             "img_pca_1",
             "img_pca_2",
@@ -131,6 +135,7 @@ if __name__ == "__main__":
         "reference": "R126116",
         "location": "Antequera, Costa del Sol",
         "title": "3 Bedroom Apartment",
+        "type": "Apartment",
         "bedrooms": 3,
         "bathrooms": 2,
         "indoor_area_sqm": 120,

@@ -1,32 +1,31 @@
-Nueva Andalucía, Costa del Sol
-Puerto Banús, Costa del Sol
+Nueva Andalucia, Costa del Sol
+Puerto Banus, Costa del Sol
 Antequera, Costa del Sol
 La Mairena, Costa del Sol
 Benalmadena, Costa del Sol
 Estepona, Costa del Sol
-San Pedro de Alcántara, Costa del Sol
-Coín, Costa del Sol
+San Pedro de Alcantara, Costa del Sol
+Coin, Costa del Sol
 Casares, Costa del Sol
 Altos de los Monteros, Costa del Sol
 La Duquesa, Costa del Sol
 Carib Playa, Costa del Sol
-El Madroñal, Costa del Sol
+El Madronal, Costa del Sol
 Marbella, Costa del Sol
 Sierra Blanca, Costa del Sol
 Jubrique, Costa del Sol
 Manilva, Costa del Sol
 Torremolinos, Costa del Sol
 Las Chapas, Costa del Sol
-Benahavís, Costa del Sol
+Benahavis, Costa del Sol
 El Paraiso, Costa del Sol
 El Rosario, Costa del Sol
 Mijas, Costa del Sol
-Alhaurín de la Torre, Costa del Sol
+Alhaurin de la Torre, Costa del Sol
 La Quinta, Costa del Sol
-Málaga, Costa del Sol
 Hacienda Las Chapas, Costa del Sol
 Ronda, Costa del Sol
-Gaucín, Costa del Sol
+Gaucin, Costa del Sol
 Los Monteros, Costa del Sol
 Alora, Costa del Sol
 Guaro, Costa del Sol
@@ -34,34 +33,34 @@ Elviria, Costa del Sol
 Monda, Costa del Sol
 Casares Playa, Costa del Sol
 Benalmadena Pueblo, Costa del Sol
-Guadalmina Baja, Costa del Sol
 Sotogrande, Costa del Sol
 Torreblanca, Costa del Sol
+Malaga, Costa del Sol
 Los Boliches, Costa del Sol
 Valtocado, Costa del Sol
-Bahía de Marbella, Costa del Sol
+Bahia de Marbella, Costa del Sol
 Mijas Costa, Costa del Sol
-Río Real, Costa del Sol
 The Golden Mile, Costa del Sol
 Costabella, Costa del Sol
-Ojén, Costa del Sol
-Alhaurín el Grande, Costa del Sol
+Ojen, Costa del Sol
+Alhaurin el Grande, Costa del Sol
 Los Arqueros, Costa del Sol
 La Cala de Mijas, Costa del Sol
+Guadalmina Baja, Costa del Sol
 New Golden Mile, Costa del Sol
 Sotogrande Playa, Costa del Sol
 Valle del Sol, Costa del Sol
 La Capellania, Costa del Sol
-Churriana, Málaga Ciudad
+Churriana, Malaga Ciudad
 Tolox, Costa del Sol
-Benaoján, Costa del Sol
+Benaojan, Costa del Sol
 Mijas Golf, Costa del Sol
 El Padron, Costa del Sol
 Algatocin, Costa del Sol
 La Zagaleta, Costa del Sol
 Aloha, Costa del Sol
 Bel Air, Costa del Sol
-Nagüeles, Costa del Sol
+Nagueles, Costa del Sol
 La Cala Golf, Costa del Sol
 Sotogrande Alto, Costa del Sol
 San Diego, Costa del Sol
@@ -78,7 +77,7 @@ Cancelada, Costa del Sol
 El Burgo, Costa del Sol
 Archidona, Costa del Sol
 Torrenueva, Costa del Sol
-Istán, Costa del Sol
+Istan, Costa del Sol
 Guadalmina Alta, Costa del Sol
 Riviera del Sol, Costa del Sol
 Pizarra, Costa del Sol
@@ -91,16 +90,16 @@ Alhaurin Golf, Costa del Sol
 Costalita, Costa del Sol
 El Chaparral, Costa del Sol
 Sierrezuela, Costa del Sol
-Teatinos, Málaga Ciudad
-Cártama, Costa del Sol
+Teatinos, Malaga Ciudad
+Cartama, Costa del Sol
 Pueblo Nuevo de Guadiaro, Costa del Sol
 Ardales, Costa del Sol
 Torreguadiaro, Costa del Sol
-La Línea, Costa del Sol
+La Linea, Costa del Sol
 Marbesa, Costa del Sol
 Selwo, Costa del Sol
 Genalguacil, Costa del Sol
-Almogía, Costa del Sol
+Almogia, Costa del Sol
 Torrequebrada, Costa del Sol
 San Luis de Sabinillas, Costa del Sol
 Cortes de la Frontera, Costa del Sol
@@ -109,30 +108,29 @@ Yunquera, Costa del Sol
 San Roque Club, Costa del Sol
 Puerto de Cabopino, Costa del Sol
 Arroyo de la Miel, Costa del Sol
-San Martín de Tesorillo, Costa del Sol
+San Martin de Tesorillo, Costa del Sol
 Casares Pueblo, Costa del Sol
 Algeciras, Costa del Sol
 Alpandeire, Costa del Sol
 Los Pacos, Costa del Sol
 Casabermeja, Costa del Sol
 Las Brisas, Costa del Sol
-Cañete la Real, Costa del Sol
+Canete la Real, Costa del Sol
 El Coto, Costa del Sol
 Alameda, Costa del Sol
-Polígonos, Málaga Ciudad
+Poligonos, Malaga Ciudad
 La Alcaidesa, Costa del Sol
 Benamara, Costa del Sol
 Las Lagunas, Costa del Sol
 Reserva de Marbella, Costa del Sol
 Villanueva de Algaidas, Costa del Sol
-El Olivar, Málaga Ciudad
+El Olivar, Malaga Ciudad
 Guadiaro, Costa del Sol
-Málaga Este, Costa del Sol
-Estación de Gaucin, Costa del Sol
+Malaga Este, Costa del Sol
+Estacion de Gaucin, Costa del Sol
 Los Barrios, Costa del Sol
 Monte Halcones, Costa del Sol
 Miraflores, Costa del Sol
-Sotogrande Costa, Costa del Sol
 La Cala Hills, Costa del Sol
 Torremar, Costa del Sol
 Sotogrande Puerto, Costa del Sol
@@ -140,6 +138,7 @@ El Faro, Costa del Sol
 Cabopino, Costa del Sol
 Estacion de Cartama, Costa del Sol
 San Enrique, Costa del Sol
+Rio Real, Costa del Sol
 Carratraca, Costa del Sol
 Valle de Abdalajis, Costa del Sol
 Cerros del Aguila, Costa del Sol
@@ -148,79 +147,80 @@ Playamar, Costa del Sol
 La Heredia, Costa del Sol
 Hacienda del Sol, Costa del Sol
 Carvajal, Costa del Sol
-Málaga Centro, Costa del Sol
+Malaga Centro, Costa del Sol
 Torremuelle, Costa del Sol
-Cortijo de Maza, Málaga Ciudad
+Cortijo de Maza, Malaga Ciudad
 Campillos, Costa del Sol
 Lauro Golf, Costa del Sol
-Finca El Pato, Málaga Ciudad
+Finca El Pato, Malaga Ciudad
 Sotogrande Marina, Costa del Sol
 Torre Real, Costa del Sol
 Mollina, Costa del Sol
 Zalea, Costa del Sol
 Punta Chullera, Costa del Sol
-Recinto Ferial, Málaga Ciudad
+Recinto Ferial, Malaga Ciudad
 Benavista, Costa del Sol
-Hacienda Paredes, Málaga Ciudad
+Hacienda Paredes, Malaga Ciudad
 El Presidente, Costa del Sol
-La Luz, Málaga Ciudad
+La Luz, Malaga Ciudad
 Montemar, Costa del Sol
 Teba, Costa del Sol
 Calanova Golf, Costa del Sol
 Villafranco del Guadalhorce, Costa del Sol
-Pinares de San Antón, Málaga Ciudad
-Nuevo San Andrés, Málaga Ciudad
+Pinares de San Anton, Malaga Ciudad
+Nuevo San Andres, Malaga Ciudad
+Sotogrande Costa, Costa del Sol
 La Campana, Costa del Sol
 Diana Park, Costa del Sol
 Los Alamos, Costa del Sol
 Puerto de la Torre, Costa del Sol
-La Palmilla, Málaga Ciudad
-Conde de Ureña, Málaga Ciudad
+La Palmilla, Malaga Ciudad
+Conde de Urena, Malaga Ciudad
 Benadalid, Costa del Sol
-Júzcar, Costa del Sol
-Ciudad Jardín, Málaga Ciudad
+Juzcar, Costa del Sol
+Ciudad Jardin, Malaga Ciudad
 El Chorro, Costa del Sol
 Arriate, Costa del Sol
-Sierra Blanquilla, Málaga Ciudad
+Sierra Blanquilla, Malaga Ciudad
 Cortijo Blanco, Costa del Sol
 La Colina, Costa del Sol
 Gibralgalia, Costa del Sol
-Guadalmar, Málaga Ciudad
-Campanillas, Málaga Ciudad
-Doña Julia, Costa del Sol
-El Cortijuelo, Málaga Ciudad
-Paseo Marítimo Oeste, Málaga Ciudad
-Centro Histórico, Málaga Ciudad
-Cerrado de Calderón, Málaga Ciudad
+Guadalmar, Malaga Ciudad
+Campanillas, Malaga Ciudad
+Dona Julia, Costa del Sol
+El Cortijuelo, Malaga Ciudad
+Paseo Maritimo Oeste, Malaga Ciudad
+Centro Historico, Malaga Ciudad
+Cerrado de Calderon, Malaga Ciudad
 El Pinillo, Costa del Sol
 Calypso, Costa del Sol
-El Candado, Málaga Ciudad
-Puerta Blanca, Málaga Ciudad
-Benarrabá, Costa del Sol
-Jimera de Líbar, Costa del Sol
+El Candado, Malaga Ciudad
+Puerta Blanca, Malaga Ciudad
+Benarraba, Costa del Sol
+Jimera de Libar, Costa del Sol
 Villanueva De La Concepcion, Costa del Sol
-Pedregalejo, Málaga Ciudad
-Huelin, Málaga Ciudad
+Pedregalejo, Malaga Ciudad
+Huelin, Malaga Ciudad
 Villanueva del Trabuco, Costa del Sol
-Parque Tecnológico, Málaga Ciudad
+Parque Tecnologico, Malaga Ciudad
 Bailen Miraflores, Costa del Sol
-La Goleta, Málaga Ciudad
-Malagueta, Málaga Ciudad
-Las Delicias, Málaga Ciudad
-Capuchinos, Málaga Ciudad
-El Torcal, Málaga Ciudad
+La Goleta, Malaga Ciudad
+Malagueta, Malaga Ciudad
+Las Delicias, Malaga Ciudad
+Capuchinos, Malaga Ciudad
+El Torcal, Malaga Ciudad
 Fuente de Piedra, Costa del Sol
-Soho, Málaga Ciudad
-Parque Clavero, Málaga Ciudad
-Olletas, Málaga Ciudad
-El Atabal, Málaga Ciudad
+Soho, Malaga Ciudad
+Parque Clavero, Malaga Ciudad
+Olletas, Malaga Ciudad
+El Atabal, Malaga Ciudad
 Villanueva del Rosario, Costa del Sol
-Montes de Málaga, Málaga Ciudad
-Alaska, Málaga Ciudad
-Martiricos, Málaga Ciudad
-El Palo, Málaga Ciudad
-La Trinidad, Málaga Ciudad
+Montes de Malaga, Malaga Ciudad
+Alaska, Malaga Ciudad
+Martiricos, Malaga Ciudad
+El Palo, Malaga Ciudad
+La Trinidad, Malaga Ciudad
 Bajondillo, Costa del Sol
-Cruz del Humilladero, Málaga Ciudad
-La Victoria, Málaga Ciudad
-Los Castillejos, Málaga Ciudad
+Cruz del Humilladero, Malaga Ciudad
+La Victoria, Malaga Ciudad
+Los Castillejos, Malaga Ciudad

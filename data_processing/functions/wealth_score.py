@@ -75,6 +75,11 @@ def rank_features(df: pd.DataFrame, price_col: str, features_col: str,
 
     feature_stats: Dict[str, dict] = {}
 
+    # save all unique feature names to txt file
+    with open("data_processing/data/features.txt", "w") as f:
+        for feat, _, _, _ in raw_stats:
+            f.write(f"{feat}\n")
+
     for feat, count, avg_with, uplift in raw_stats:
         z = (uplift - mean_uplift) / std_uplift
         # clamp extremes
