@@ -1,10 +1,8 @@
-import csv
-import io
 import json
 import pandas as pd
 
-from functions.image_features import get_image_features
-from functions.description_features import get_description_features
+from functions.efficientnet_process_one import get_efficientnet_features
+from functions.description_features import extract_description_features
 from functions.clean_data import fill_missing_numeric, remove_outliers
 
 COLUMNS = [
@@ -16,22 +14,27 @@ COLUMNS = [
     "indoor_area_sqm",
     "outdoor_area_sqm",
     "features",
+    "description",
 ]
 
 
-def process_row_csv( row_csv: str, config: dict, image_folder: str = None, 
-                    description_folder: str = None, delimiter: str = "|"):
+def _normalize_row_dict(row_data: dict) -> dict:
+    """Ensure all expected columns exist in the row dict."""
+    return {col: row_data.get(col, "") for col in COLUMNS}
 
-    # parse csv row
-    reader = csv.reader(io.StringIO(row_csv))
-    parsed = next(reader)
-    if parsed is None:
-        raise ValueError("empty row")
 
-    if len(parsed) < len(COLUMNS):
-        parsed += [""] * (len(COLUMNS) - len(parsed))
+def process_row(
+    row_data: dict,
+    config: dict,
+    image_folder: str = None,
+    delimiter: str = "|",
+):
+    """
+    Process a single property row coming from structured JSON/dict input.
 
-    row = {COLUMNS[i]: parsed[i] for i in range(len(COLUMNS))}
+    row_data should contain keys in COLUMNS.
+    """
+    row = _normalize_row_dict(row_data)
     df = pd.DataFrame([row], columns=COLUMNS)
 
     # numeric conversions
@@ -40,6 +43,7 @@ def process_row_csv( row_csv: str, config: dict, image_folder: str = None,
 
     # wealth score
     from functions.wealth_score import transform_single_property
+
     feature_stats = config["feature_stats"]
 
     df["wealth_score"] = df["features"].apply(
@@ -54,34 +58,24 @@ def process_row_csv( row_csv: str, config: dict, image_folder: str = None,
         lambda loc: loc_means.get(loc, global_avg)
     )
 
-    # image features
+    # image features (EfficientNet + PCA)
     if image_folder is not None:
-        feats = get_image_features(image_folder)
+        feats = get_efficientnet_features(image_folder)
     else:
-        feats = {
-            "white_ratio": 0,
-            "blue_ratio": 0,
-            "green_ratio": 0,
-            "dark_ratio": 0,
-            "mean_brightness": 0,
-            "mean_saturation": 0,
-        }
+        # No images, use zeros for all PCA components
+        feats = {f"img_pca_{i}": 0.0 for i in range(1, 11)}
 
-    df["white_ratio"] = feats["white_ratio"]
-    df["blue_ratio"] = feats["blue_ratio"]
-    df["green_ratio"] = feats["green_ratio"]
-    df["dark_ratio"] = feats["dark_ratio"]
-    df["mean_brightness"] = feats["mean_brightness"]
-    df["mean_saturation"] = feats["mean_saturation"]
+    for i in range(1, 11):
+        df[f"img_pca_{i}"] = feats[f"img_pca_{i}"]
 
-    # description features
-    if description_folder is not None:
-        desc = get_description_features(df["reference"].iloc[0], description_folder)
-        df["description_length_words"] = desc["description_length_words"]
-        df["special_char_count"] = desc["special_char_count"]
+    # description features: prefer in-memory text
+    if "description" in row and row["description"] != "":
+        desc = extract_description_features(row["description"])
     else:
-        df["description_length_words"] = 0
-        df["special_char_count"] = 0
+        desc = {"description_length_words": 0, "special_char_count": 0}
+
+    df["description_length_words"] = desc["description_length_words"]
+    df["special_char_count"] = desc["special_char_count"]
 
     # clean missing numeric
     df = fill_missing_numeric(df)
@@ -89,17 +83,21 @@ def process_row_csv( row_csv: str, config: dict, image_folder: str = None,
     # clip outliers
     df = remove_outliers(df)
 
-    # final output order
+    # final output order (matching create_train_data.py structure)
     df = df[
         [
             "location_encoded",
             "wealth_score",
-            "white_ratio",
-            "blue_ratio",
-            "green_ratio",
-            "dark_ratio",
-            "mean_brightness",
-            "mean_saturation",
+            "img_pca_1",
+            "img_pca_2",
+            "img_pca_3",
+            "img_pca_4",
+            "img_pca_5",
+            "img_pca_6",
+            "img_pca_7",
+            "img_pca_8",
+            "img_pca_9",
+            "img_pca_10",
             "description_length_words",
             "special_char_count",
             "bedrooms",
@@ -112,17 +110,42 @@ def process_row_csv( row_csv: str, config: dict, image_folder: str = None,
     return df
 
 
+def process_object_json(
+    object_json: str,
+    config: dict,
+    image_folder: str = None,
+    delimiter: str = "|",
+):
+    row = json.loads(object_json)
+
+    return process_row(
+        row,
+        config,
+        image_folder=image_folder,
+        delimiter=delimiter,
+    )
+
+
 if __name__ == "__main__":
-    example = 'R126116,"Nueva Andalucía, Costa del Sol",3 Bedroom Apartment,3,2,120,NA,Close to Shops|Electricity Utilities|Close to Town'
+    example = json.dumps({
+        "reference": "R126116",
+        "location": "Antequera, Costa del Sol",
+        "title": "3 Bedroom Apartment",
+        "bedrooms": 3,
+        "bathrooms": 2,
+        "indoor_area_sqm": 120,
+        "outdoor_area_sqm": None,
+        "features": "Close to Shops|Electricity Utilities|Close to Town",
+        "description": "A beautiful apartment in the heart of Antequera."
+    })
 
     with open("data_processing/data/preprocessing.json", "r") as f:
         config = json.load(f)
 
-    out = process_row_csv(
+    out = process_object_json(
         example,
         config,
         image_folder="data_processing/data/images/R19940",
-        description_folder="data_processing/data/descriptions"
     )
 
     print(out.to_dict(orient="records"))

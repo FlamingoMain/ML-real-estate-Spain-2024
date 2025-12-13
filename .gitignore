@@ -5,3 +5,7 @@ data_processing/data/descriptions/*
 !data_processing/data/descriptions/.gitkeep
 
 data_processing/functions/__pycache__/
+
+machine_learning/
+
+data_processing/data/image_embeddings.csv
