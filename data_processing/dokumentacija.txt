@@ -33,6 +33,11 @@ location encoding:
 kiekvienam location paskaiciuojam vidutine to location kaina
 ir tada kiekvienam objektui vietoj lokacijos irasom vidutine tos lokacijos kaina
 
+type encoding:
+type issitraukiam is title, jei title "3 Bedroom apartment", type - 
+kiekvienam type paskaiciuojam vidutine to type kaina
+ir tada kiekvienam objektui vietoj type irasom vidutine tos type kaina
+
 
 
 nuotrauku apdorojimas:
