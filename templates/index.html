@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Spain 2024 Real Estate Price Estimator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="app">
+
+    <header class="header">
+        <h1>Spain 2024 Real Estate Price Estimator</h1>
+        <p>Machine-learning–based property valuation</p>
+    </header>
+
+    <form id="predict-form" class="card" enctype="multipart/form-data">
+
+        <!-- LOCATION -->
+        <div class="section">
+            <h2>Location</h2>
+
+            <select id="region" required>
+                <option value="">Select region</option>
+                {% for r in regions %}
+                <option value="{{ r }}">{{ r }}</option>
+                {% endfor %}
+            </select>
+
+            <div class="select-search">
+                <div id="location-select" class="select-box">Select city / area</div>
+
+                <div id="location-dropdown" class="select-dropdown hidden">
+                    <input id="location-filter" placeholder="Search…">
+                    <div id="location-options"></div>
+                </div>
+
+                <input type="hidden" name="location" id="location-hidden" required>
+            </div>
+        </div>
+
+        <!-- PROPERTY -->
+        <div class="section">
+            <h2>Property Details</h2>
+
+            <input name="title" placeholder="Title (e.g. 3 Bedroom Apartment)">
+            <textarea name="description" placeholder="Description"></textarea>
+
+            <!-- FEATURES TAG INPUT -->
+            <div class="feature-input">
+                <div id="feature-tags" class="feature-tags"></div>
+                <input id="feature-text" placeholder="Add feature and press Enter or |">
+                <input type="hidden" name="features" id="features-hidden">
+            </div>
+        </div>
+
+        <!-- NUMBERS -->
+        <div class="grid">
+            <input type="number" name="bedrooms" placeholder="Bedrooms">
+            <input type="number" name="bathrooms" placeholder="Bathrooms">
+            <input type="number" name="indoor_area_sqm" placeholder="Indoor m²">
+            <input type="number" name="outdoor_area_sqm" placeholder="Outdoor m²">
+        </div>
+
+        <!-- IMAGES -->
+        <div class="section">
+            <h2>Images</h2>
+
+            <div id="dropzone" class="dropzone">
+                <p>Drag & drop images here</p>
+                <span>or click to browse</span>
+                <input type="file" name="images" id="images" multiple hidden>
+            </div>
+
+            <div id="preview" class="preview"></div>
+        </div>
+
+        <button type="submit" class="primary">Predict Price</button>
+    </form>
+
+    <!-- RESULT -->
+    <div id="result" class="result hidden">
+        <p>Estimated value</p>
+        <h3 id="price">—</h3>
+    </div>
+
+    <!-- STATS -->
+    <div class="card" style="margin-top:40px">
+        <h2>Spain Real Estate Market Snapshot</h2>
+
+        <div class="stats-grid">
+            <div class="stat"><span>National avg.</span><strong>€2,200 / m²</strong></div>
+            <div class="stat"><span>Annual growth</span><strong>+4.1%</strong></div>
+            <div class="stat"><span>Coastal</span><strong>€3,000–4,500</strong></div>
+            <div class="stat"><span>Inland</span><strong>€1,200–1,800</strong></div>
+            <div class="stat"><span>Foreign buyers</span><strong>~15%</strong></div>
+            <div class="stat"><span>Supply</span><strong>Below demand</strong></div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    const REGION_MAP = {{ region_map | tojson }};
+</script>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+</html>

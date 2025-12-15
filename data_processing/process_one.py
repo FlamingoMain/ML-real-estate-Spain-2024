@@ -1,10 +1,16 @@
 import json
 import pandas as pd
 
-from functions.efficientnet_process_one import get_efficientnet_features
-from functions.description_features import extract_description_features
-from functions.clean_data import fill_missing_numeric, remove_outliers
-from functions.title_encoding import extract_type
+#rom functions.efficientnet_process_one import get_efficientnet_features
+#from functions.description_features import extract_description_features
+#from functions.clean_data import fill_missing_numeric, remove_outliers
+#from functions.title_encoding import extract_type
+
+
+from data_processing.functions.efficientnet_process_one import get_efficientnet_features
+from data_processing.functions.description_features import extract_description_features
+from data_processing.functions.clean_data import fill_missing_numeric
+from data_processing.functions.title_encoding import extract_type
 
 COLUMNS = [
     "reference",
@@ -44,7 +50,7 @@ def process_row(
         df[col] = pd.to_numeric(df[col], errors="coerce")
 
     # wealth score
-    from functions.wealth_score import transform_single_property
+    from data_processing.functions.wealth_score import transform_single_property
 
     feature_stats = config["feature_stats"]
 
