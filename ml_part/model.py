@@ -13,7 +13,7 @@ print("##########################################")
 # -------------------------------------------------
 # Load processed training data
 # -------------------------------------------------
-df = pd.read_csv("train_processed2.csv")
+df = pd.read_csv("data_processing/data/train_processed.csv")
 
 # -------------------------------------------------
 # Basic sanity check (IMPORTANT)

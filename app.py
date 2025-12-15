@@ -22,6 +22,12 @@ with open(os.path.join(DATA_DIR, "preprocessing.json"), "r") as f:
 with open(os.path.join(DATA_DIR, "locations.txt"), "r", encoding="utf-8") as f:
     LOCATIONS = [line.strip() for line in f if line.strip()]
 
+with open(os.path.join(DATA_DIR, "features.txt"), "r", encoding="utf-8") as f:
+    FEATURES = [line.strip() for line in f if line.strip()]
+
+with open(os.path.join(DATA_DIR, "types.txt"), "r", encoding="utf-8") as f:
+    TYPES = [line.strip() for line in f if line.strip()]
+
 # Build region → locations mapping
 REGION_MAP = {}
 for loc in LOCATIONS:
@@ -55,6 +61,8 @@ def index():
         "index.html",
         regions=sorted(REGION_MAP.keys()),
         region_map=REGION_MAP,
+        features_list=FEATURES,
+        types_list=TYPES,
     )
 
 
@@ -62,6 +70,7 @@ def index():
 def predict():
     # ---------- basic fields ----------
     location = request.form.get("location")
+    property_type = request.form.get("property_type", "")
     title = request.form.get("title", "")
     description = request.form.get("description", "")
     features = request.form.get("features", "")
@@ -88,7 +97,7 @@ def predict():
         "reference": "UI_INPUT",
         "location": location,
         "title": title,
-        "type": None,  # ignored downstream
+        "type": property_type,
         "bedrooms": bedrooms,
         "bathrooms": bathrooms,
         "indoor_area_sqm": indoor_area_sqm,
@@ -106,9 +115,6 @@ def predict():
         )
 
         processed_features = df.iloc[0].to_dict()
-
-        # Ignore type_encoded if process_row still produces it
-        processed_features.pop("type_encoded", None)
 
         # ---------- PREDICT ----------
         price = predict_price(**processed_features)

@@ -1,116 +1,172 @@
 // =====================================================
-// REGION → LOCATION (UNCHANGED LOGIC)
+// HELPERS
 // =====================================================
 
-const regionSelect = document.getElementById("region");
-const selectBox = document.getElementById("location-select");
-const dropdown = document.getElementById("location-dropdown");
-const filterInput = document.getElementById("location-filter");
-const optionsBox = document.getElementById("location-options");
-const hiddenLocation = document.getElementById("location-hidden");
+const sortAZ = (arr) => arr.slice().sort((a, b) => a.localeCompare(b));
 
-let activeLocations = [];
+function renderOptions(container, list, onSelect) {
+    container.innerHTML = "";
 
-regionSelect.addEventListener("change", () => {
-    activeLocations = REGION_MAP[regionSelect.value] || [];
-    selectBox.textContent = "Select city / area";
-    hiddenLocation.value = "";
-    filterInput.value = "";
-    renderOptions(activeLocations);
-});
-
-selectBox.addEventListener("click", (e) => {
-    e.stopPropagation();
-    if (activeLocations.length === 0) return;
-    dropdown.classList.toggle("hidden");
-    filterInput.focus();
-});
-
-filterInput.addEventListener("input", () => {
-    const q = filterInput.value.toLowerCase();
-    renderOptions(
-        activeLocations.filter(loc => loc.toLowerCase().includes(q))
-    );
-});
-
-function renderOptions(list) {
-    optionsBox.innerHTML = "";
-
-    if (list.length === 0) {
+    if (!list.length) {
         const empty = document.createElement("div");
         empty.textContent = "No results";
         empty.style.opacity = "0.6";
-        optionsBox.appendChild(empty);
+        container.appendChild(empty);
         return;
     }
 
-    list.forEach(loc => {
+    list.forEach(item => {
         const div = document.createElement("div");
-        div.textContent = loc;
-        div.addEventListener("click", () => {
-            selectBox.textContent = loc;
-            hiddenLocation.value = loc;
-            dropdown.classList.add("hidden");
-        });
-        optionsBox.appendChild(div);
+        div.className = "select-option";
+        div.textContent = item;
+        div.onclick = () => onSelect(item);
+        container.appendChild(div);
     });
 }
 
-// Close dropdown on outside click or scroll
-document.addEventListener("click", () => dropdown.classList.add("hidden"));
-window.addEventListener("scroll", () => dropdown.classList.add("hidden"));
+function setupDropdown({
+    box,
+    dropdown,
+    filter,
+    options,
+    getData,
+    onSelect,
+    otherwise = null, // 👈 NEW
+}) {
+    box.addEventListener("click", (e) => {
+        e.stopPropagation();
+        dropdown.classList.toggle("hidden");
+        renderOptions(options, sortAZ(getData()), onSelect);
+        filter?.focus();
+    });
+
+    filter?.addEventListener("input", () => {
+        const q = filter.value.toLowerCase();
+
+        let filtered = getData().filter(x =>
+            x.toLowerCase().includes(q)
+        );
+
+        // 👇 jei nieko nerasta – rodom otherwise
+        if (filtered.length === 0 && otherwise) {
+            filtered = [otherwise];
+        }
+
+        renderOptions(options, sortAZ(filtered), onSelect);
+    });
+}
+
+
+// close all dropdowns
+document.addEventListener("click", () => {
+    document.querySelectorAll(".select-dropdown").forEach(d =>
+        d.classList.add("hidden")
+    );
+});
+window.addEventListener("scroll", () => {
+    document.querySelectorAll(".select-dropdown").forEach(d =>
+        d.classList.add("hidden")
+    );
+});
 
 
 // =====================================================
-// FEATURES INPUT (ENTER → TAGS, | SPLIT, NO SUBMIT)
+// REGION → CITY DROPDOWNS
+// =====================================================
+
+const regionBox = document.getElementById("region-select");
+const regionDropdown = document.getElementById("region-dropdown");
+const regionFilter = document.getElementById("region-filter");
+const regionOptions = document.getElementById("region-options");
+const regionHidden = document.getElementById("region-hidden");
+
+const cityBox = document.getElementById("location-select");
+const cityDropdown = document.getElementById("location-dropdown");
+const cityFilter = document.getElementById("location-filter");
+const cityOptions = document.getElementById("location-options");
+const cityHidden = document.getElementById("location-hidden");
+
+const regions = sortAZ(Object.keys(REGION_MAP));
+let activeCities = [];
+
+setupDropdown({
+    box: regionBox,
+    dropdown: regionDropdown,
+    filter: regionFilter,
+    options: regionOptions,
+    getData: () => regions,
+    onSelect: (region) => {
+        regionBox.textContent = region;
+        regionHidden.value = region;
+        regionDropdown.classList.add("hidden");
+
+        activeCities = REGION_MAP[region] || [];
+        cityBox.textContent = "Select city / area";
+        cityHidden.value = "";
+        cityFilter.value = "";
+    }
+});
+
+setupDropdown({
+    box: cityBox,
+    dropdown: cityDropdown,
+    filter: cityFilter,
+    options: cityOptions,
+    getData: () => activeCities,
+    onSelect: (city) => {
+        cityBox.textContent = city;
+        cityHidden.value = city;
+        cityDropdown.classList.add("hidden");
+    }
+});
+
+
+// =====================================================
+// PROPERTY TYPE DROPDOWN
+// =====================================================
+
+const typeBox = document.getElementById("type-select");
+const typeDropdown = document.getElementById("type-dropdown");
+const typeFilter = document.getElementById("type-filter");
+const typeOptions = document.getElementById("type-options");
+const typeHidden = document.getElementById("type-hidden");
+
+const types = sortAZ(TYPES_LIST || []);
+
+setupDropdown({
+    box: typeBox,
+    dropdown: typeDropdown,
+    filter: typeFilter,
+    options: typeOptions,
+    getData: () => types,
+    otherwise: "Other",
+    onSelect: (t) => {
+        typeBox.textContent = t;
+        typeHidden.value = t;
+        typeDropdown.classList.add("hidden");
+    }
+});
+
+
+
+// =====================================================
+// FEATURES (SEARCH + CLICK + CUSTOM)
 // =====================================================
 
 const featureInput = document.getElementById("feature-text");
 const featureTagsBox = document.getElementById("feature-tags");
 const featureHidden = document.getElementById("features-hidden");
+const allFeaturesBox = document.getElementById("all-features");
 
-let features = [];
+const FEATURES_SET = new Set(FEATURES_LIST);
+let availableFeatures = sortAZ([...FEATURES_LIST]);
+let selectedFeatures = [];
 
-// Handle Enter ONLY inside features input
-featureInput.addEventListener("keydown", (e) => {
-    if (e.key === "Enter") {
-        e.preventDefault(); // ⛔ prevent form submit
-
-        const text = featureInput.value.trim();
-        if (!text) return;
-
-        processFeatureText(text);
-        featureInput.value = "";
-    }
-});
-
-// Split text by | ONLY when Enter is pressed
-function processFeatureText(text) {
-    const parts = text
-        .split("|")
-        .map(t => t.trim())
-        .filter(t => t.length > 0);
-
-    parts.forEach(addFeature);
-    updateFeatures();
-}
-
-function addFeature(text) {
-    if (!features.includes(text)) {
-        features.push(text);
-    }
-}
-
-function removeFeature(text) {
-    features = features.filter(f => f !== text);
-    updateFeatures();
-}
-
-function updateFeatures() {
-    featureHidden.value = features.join("|");
+function updateSelectedFeatures() {
+    featureHidden.value = selectedFeatures.join("|");
     featureTagsBox.innerHTML = "";
 
-    features.forEach(f => {
+    selectedFeatures.forEach(f => {
         const tag = document.createElement("div");
         tag.className = "feature-tag";
         tag.innerHTML = `${f} <span>×</span>`;
@@ -119,9 +175,77 @@ function updateFeatures() {
     });
 }
 
+function renderAvailableFeatures(list = availableFeatures) {
+    allFeaturesBox.innerHTML = "";
+
+    list.forEach(f => {
+        const btn = document.createElement("div");
+        btn.className = "feature-tag clickable";
+        btn.textContent = f;
+        btn.onclick = () => addFeature(f);
+        allFeaturesBox.appendChild(btn);
+    });
+}
+
+function addFeature(text) {
+    if (selectedFeatures.includes(text)) return;
+
+    selectedFeatures.push(text);
+
+    if (FEATURES_SET.has(text)) {
+        availableFeatures = availableFeatures.filter(f => f !== text);
+    }
+
+    updateSelectedFeatures();
+    renderAvailableFeatures();
+}
+
+function removeFeature(text) {
+    selectedFeatures = selectedFeatures.filter(f => f !== text);
+
+    if (FEATURES_SET.has(text) && !availableFeatures.includes(text)) {
+        availableFeatures.push(text);
+        availableFeatures = sortAZ(availableFeatures);
+    }
+
+    updateSelectedFeatures();
+    renderAvailableFeatures();
+}
+
+featureInput.addEventListener("input", () => {
+    const q = featureInput.value.toLowerCase();
+    if (!q) {
+        renderAvailableFeatures();
+        return;
+    }
+
+    renderAvailableFeatures(
+        availableFeatures.filter(f =>
+            f.toLowerCase().includes(q)
+        )
+    );
+});
+
+featureInput.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter") return;
+    e.preventDefault();
+
+    const text = featureInput.value.trim();
+    if (!text) return;
+
+    const match = availableFeatures.find(
+        f => f.toLowerCase() === text.toLowerCase()
+    );
+
+    addFeature(match || text);
+    featureInput.value = "";
+});
+
+renderAvailableFeatures();
+
 
 // =====================================================
-// IMAGE DROPZONE (UNCHANGED)
+// IMAGE DROPZONE
 // =====================================================
 
 const dropzone = document.getElementById("dropzone");
@@ -129,28 +253,24 @@ const imageInput = document.getElementById("images");
 const preview = document.getElementById("preview");
 
 dropzone.addEventListener("click", () => imageInput.click());
-
-dropzone.addEventListener("dragover", (e) => {
+dropzone.addEventListener("dragover", e => {
     e.preventDefault();
     dropzone.classList.add("dragover");
 });
-
-dropzone.addEventListener("dragleave", () => {
-    dropzone.classList.remove("dragover");
-});
-
-dropzone.addEventListener("drop", (e) => {
+dropzone.addEventListener("dragleave", () =>
+    dropzone.classList.remove("dragover")
+);
+dropzone.addEventListener("drop", e => {
     e.preventDefault();
     dropzone.classList.remove("dragover");
     imageInput.files = e.dataTransfer.files;
     showPreviews();
 });
-
 imageInput.addEventListener("change", showPreviews);
 
 function showPreviews() {
     preview.innerHTML = "";
-    Array.from(imageInput.files).forEach(file => {
+    [...imageInput.files].forEach(file => {
         if (!file.type.startsWith("image/")) return;
         const img = document.createElement("img");
         img.src = URL.createObjectURL(file);
@@ -160,7 +280,7 @@ function showPreviews() {
 
 
 // =====================================================
-// FORM SUBMIT → FETCH → SHOW RESULT (UNCHANGED)
+// FORM SUBMIT
 // =====================================================
 
 const form = document.getElementById("predict-form");
@@ -170,7 +290,7 @@ const priceEl = document.getElementById("price");
 form.addEventListener("submit", async (e) => {
     e.preventDefault();
 
-    if (!hiddenLocation.value) {
+    if (!cityHidden.value) {
         alert("Please select a city / area.");
         return;
     }
@@ -179,19 +299,16 @@ form.addEventListener("submit", async (e) => {
     priceEl.textContent = "Calculating…";
 
     try {
-        const response = await fetch("/predict", {
+        const res = await fetch("/predict", {
             method: "POST",
             body: new FormData(form)
         });
 
-        if (!response.ok) {
-            throw new Error("Prediction failed");
-        }
+        if (!res.ok) throw new Error();
 
-        const data = await response.json();
+        const data = await res.json();
         priceEl.textContent = "€" + data.price.toLocaleString();
-    } catch (err) {
+    } catch {
         priceEl.textContent = "Error calculating price";
-        console.error(err);
     }
 });

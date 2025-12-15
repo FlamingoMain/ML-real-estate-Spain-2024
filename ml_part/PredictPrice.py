@@ -11,6 +11,7 @@ clf2 = joblib.load(MODEL_PATH)
 
 def predict_price(
     location_encoded,
+    type_encoded,
     wealth_score,
     img_pca_1, img_pca_2, img_pca_3, img_pca_4, img_pca_5,
     img_pca_6, img_pca_7, img_pca_8, img_pca_9, img_pca_10,
@@ -23,6 +24,7 @@ def predict_price(
 ):
     input_df = pd.DataFrame([{
         "location_encoded": location_encoded,
+        "type_encoded": type_encoded,
         "wealth_score": wealth_score,
         "img_pca_1": img_pca_1,
         "img_pca_2": img_pca_2,

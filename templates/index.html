@@ -21,13 +21,20 @@
         <div class="section">
             <h2>Location</h2>
 
-            <select id="region" required>
-                <option value="">Select region</option>
-                {% for r in regions %}
-                <option value="{{ r }}">{{ r }}</option>
-                {% endfor %}
-            </select>
+            <p>Region</p>
+            <div class="select-search">
+                <div id="region-select" class="select-box">Select region</div>
 
+                <div id="region-dropdown" class="select-dropdown hidden">
+                    <input id="region-filter" placeholder="Search…">
+                    <div id="region-options"></div>
+                </div>
+
+                <input type="hidden" name="region" id="region-hidden" required>
+            </div>
+
+
+            <p>City / Area</p>
             <div class="select-search">
                 <div id="location-select" class="select-box">Select city / area</div>
 
@@ -44,23 +51,44 @@
         <div class="section">
             <h2>Property Details</h2>
 
+            <p>Type</p>
+            <div class="select-search">
+                <div id="type-select" class="select-box">Select property type</div>
+
+                <div id="type-dropdown" class="select-dropdown hidden">
+                    <input id="type-filter" placeholder="Search…">
+                    <div id="type-options"></div>
+                </div>
+
+                <input type="hidden" name="property_type" id="type-hidden" required>
+            </div>
+
+
+            <p>Title</p>
             <input name="title" placeholder="Title (e.g. 3 Bedroom Apartment)">
+            <p>Description</p>
             <textarea name="description" placeholder="Description"></textarea>
 
             <!-- FEATURES TAG INPUT -->
+            <p>Features</p>
             <div class="feature-input">
                 <div id="feature-tags" class="feature-tags"></div>
-                <input id="feature-text" placeholder="Add feature and press Enter or |">
+                <input id="feature-text" placeholder="Add feature and press Enter">
                 <input type="hidden" name="features" id="features-hidden">
+                <div id="all-features" style="margin-top:10px;"></div>
             </div>
         </div>
 
         <!-- NUMBERS -->
         <div class="grid">
-            <input type="number" name="bedrooms" placeholder="Bedrooms">
-            <input type="number" name="bathrooms" placeholder="Bathrooms">
-            <input type="number" name="indoor_area_sqm" placeholder="Indoor m²">
-            <input type="number" name="outdoor_area_sqm" placeholder="Outdoor m²">
+            <p>Bedrooms</p>
+            <p>Bathrooms</p>
+            <input type="number" name="bedrooms" placeholder="Bedrooms" min="0">  
+            <input type="number" name="bathrooms" placeholder="Bathrooms" min="0">
+            <p>Indoor Area (m²)</p>
+            <p>Outdoor Area (m²)</p>
+            <input type="number" name="indoor_area_sqm" placeholder="Indoor m²" min="0">
+            <input type="number" name="outdoor_area_sqm" placeholder="Outdoor m²" min="0">
         </div>
 
         <!-- IMAGES -->
@@ -103,6 +131,8 @@
 
 <script>
     const REGION_MAP = {{ region_map | tojson }};
+    const FEATURES_LIST = {{ features_list | tojson }};
+    const TYPES_LIST = {{ types_list | tojson }};
 </script>
 <script src="{{ url_for('static', filename='app.js') }}"></script>
 

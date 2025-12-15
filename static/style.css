@@ -187,9 +187,15 @@ textarea {
     cursor: pointer;
 }
 
-.select-dropdown div:hover {
+.select-option {
+    padding: 14px 18px;
+    cursor: pointer;
+}
+
+.select-option:hover {
     background: #f1f5ff;
 }
+
 
 /* ---------- FEATURE TAGS ---------- */
 .feature-input {
@@ -222,6 +228,19 @@ textarea {
     cursor: pointer;
     opacity: 0.85;
 }
+
+.feature-tag.clickable {
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
+.feature-tag.clickable:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
 
 /* ---------- DROPZONE ---------- */
 .dropzone {
@@ -321,4 +340,23 @@ textarea {
     font-size: 1.2rem;
     display: block;
     margin-top: 4px;
+}
+
+
+
+
+
+
+#all-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    max-height: 200px;      /* kiek rodom */
+    overflow-y: auto;       /* scroll */
+    padding: 6px;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fafafa;
 }
